@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f6f2" />
+    <meta
+      name="description"
+      content="FlexRAG：将企业文档变成可检索、可追溯、可接入的知识库。混合检索、PDF 原文定位、轻量知识图谱与 Python SDK。"
+    />
+    <title>FlexRAG — 从文档，到有依据的回答</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="preload" href="assets/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#" aria-label="FlexRAG 首页">
+          <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5" />
+            <rect x="11" y="11" width="18" height="18" rx="5" />
+            <path d="m15 16 2 2 4-5" />
+          </svg>
+          <span>FlexRAG<span class="brand-period">.</span></span>
+        </a>
+        <nav class="desktop-nav" aria-label="主导航">
+          <a href="#film">产品演示</a>
+          <a href="#workflow">文档理解</a>
+          <a href="#evidence">原文溯源</a>
+          <a href="#chat">知识问答</a>
+          <a href="#graph">知识图谱</a>
+          <a href="#developers">开发者</a>
+        </nav>
+        <a class="header-action" href="#developers">探索项目 <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle icon-button" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mobile-nav">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+      </div>
+      <nav id="mobile-nav" class="mobile-nav" aria-label="移动端导航" hidden>
+        <a href="#film">产品演示</a><a href="#workflow">文档理解</a><a href="#evidence">原文溯源</a><a href="#chat">知识问答</a><a href="#graph">知识图谱</a><a href="#developers">开发者</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero page-width" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> 轻量级 · 可插拔的 RAG 应用</p>
+          <h1 id="hero-title">从文档，到<br /><span>有依据的回答。</span></h1>
+          <p class="hero-description">将分散的企业文档，变成可检索、可追溯、可接入的知识库。<br class="desktop-break" />从解析到引用，每一步都可以独立调节。</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#film">观看演示 <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 5.5v13l11-6.5Z" /></svg></a>
+            <a class="button button-secondary" href="#developers">查看 SDK <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m8 9-4 3 4 3m8-6 4 3-4 3m-3-9-2 12" /></svg></a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-caption"><span>知识库工作台</span><span class="mono">FLEXRAG / 01</span></div>
+          <button class="product-window image-button" type="button" data-image="assets/workspace.png" data-alt="FlexRAG 知识库工作台，展示多个企业知识库与文档数量" aria-label="放大查看知识库工作台">
+            <span class="window-bar" aria-hidden="true"><span class="window-dots"><i></i><i></i><i></i></span><span class="window-address">flexrag / knowledge</span><span class="window-corner">↗</span></span>
+            <img src="assets/workspace.png" alt="FlexRAG 知识库工作台，按业务领域组织文档" width="1440" height="960" fetchpriority="high" />
+          </button>
+          <div class="hero-note"><span class="note-line" aria-hidden="true"></span><span>一个工作台，管理你的知识资产</span></div>
+        </div>
+        <div class="hero-bottom"><span>从原始文件到检索答案，每一步都看得见。</span><a href="#workflow" aria-label="继续了解 FlexRAG 产品"><span>向下探索</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6" /></svg></a></div>
+      </section>
+
+      <section class="film-section page-width" id="film" aria-labelledby="film-title">
+        <div class="film-heading">
+          <div><p class="section-index mono">00 / 产品演示</p><h2 id="film-title">65 秒，走完一条知识链路</h2></div>
+        </div>
+        <figure class="film-figure">
+          <div class="film-frame">
+            <video controls playsinline preload="metadata" poster="assets/flexrag-product-story-poster.jpg" width="1920" height="1080" aria-label="FlexRAG 产品演示视频">
+              <source src="assets/flexrag-product-story.mp4" type="video/mp4" />
+              你的浏览器不支持视频播放，可以直接打开 assets/flexrag-product-story.mp4。
+            </video>
+          </div>
+          <figcaption><span><span class="small-dot" aria-hidden="true"></span> 从知识库、文档理解、原文溯源，到图谱、检索与问答</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="pipeline-section" id="workflow" aria-labelledby="workflow-title">
+        <div class="page-width">
+          <div class="section-heading">
+            <div><p class="section-index mono">01 / 从入库到提问</p><h2 id="workflow-title">两条管线，每个环节都可调优</h2></div>
+            <p>入库将文档转成可检索的结构化知识；提问时结合问题特征找回上下文，再生成带引用的回答。</p>
+          </div>
+          <ol class="pipeline">
+            <li class="pipeline-step">
+              <div class="step-top"><span class="step-number mono">01</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6Z"/><path d="M14 3v6h6M8 13h8m-8 4h5"/></svg></div>
+              <span class="pipeline-stage mono">INGEST</span><h3>先理解文档，再建立索引</h3><p>解析、分块与向量化分层处理，页码和位置元数据随内容保留，为定位与引用建立基础。</p>
+              <span class="step-detail mono">Parse → Chunk → Embed</span>
+            </li>
+            <li class="pipeline-step">
+              <div class="step-top"><span class="step-number mono">02</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4m-9-7h8m-4-4v8"/></svg></div>
+              <span class="pipeline-stage mono">RETRIEVE</span><h3>不只依赖一种召回方式</h3><p>语义与全文检索并行召回、加权融合；按需启用重排，兼顾语义相关与专有名词命中。</p>
+              <span class="step-detail mono">Vector + Fulltext → RRF</span>
+            </li>
+            <li class="pipeline-step">
+              <div class="step-top"><span class="step-number mono">03</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.5 9.5 9.5 0 0 1-4-.9L3 21l1.9-4.9A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z"/><path d="M8 10h8m-8 4h4"/></svg></div>
+              <span class="pipeline-stage mono">GENERATE</span><h3>回答与证据一起交付</h3><p>按 token 预算组装上下文，流式生成回答；引用链接对应实际使用的来源片段。</p>
+              <span class="step-detail mono">Retrieve → Generate → Cite</span>
+            </li>
+          </ol>
+          <div class="format-row"><span>8 类格式，统一进入知识管线</span><div class="format-list" aria-label="支持的文件格式"><span>PDF</span><span>DOCX</span><span>Markdown</span><span>HTML</span><span>CSV</span><span>PPTX</span><span>TXT</span><span>Images / OCR</span></div></div>
+        </div>
+      </section>
+
+      <section class="document-section page-width section-space" id="documents" aria-labelledby="documents-title">
+        <div class="section-heading">
+          <div><p class="section-index mono">02 / 文档理解</p><h2 id="documents-title">不是切成片段，<br />而是保留知识的结构</h2></div>
+          <p>标题、表格、图片与正文各自承载信息，FlexRAG 让它们以适合检索的方式进入知识库。</p>
+        </div>
+        <div class="document-layout">
+          <figure class="document-figure">
+            <button class="image-button screenshot-frame" type="button" data-image="assets/document-understanding.png" data-alt="FlexRAG PDF 分块视图，中间为 RAG 综述论文的图文页面，右侧列出对应分块、页码与 token 数" aria-label="放大查看 PDF 图文与上下文定位">
+              <img src="assets/document-understanding.png" alt="RAG 综述论文中的图示与正文被拆成可定位的分块，右侧显示原文片段" width="2000" height="1056" loading="lazy" />
+            </button>
+            <figcaption><span><span class="small-dot" aria-hidden="true"></span> 图片也能成为可定位的知识片段</span><span class="mono">DOCUMENT UNDERSTANDING</span></figcaption>
+          </figure>
+          <div class="document-capabilities">
+            <article><span class="capability-number mono">01</span><h3>识别版面，而不只是识别文字</h3><p>中英文 OCR 结合版面分析，正文、表格与图片分区处理；表格保留行列结构。</p></article>
+            <article><span class="capability-number mono">02</span><h3>分块跟随文档结构</h3><p>自动识别标题层级，按文档结构选择切分深度；无结构文本回退到递归分块。</p></article>
+            <article><span class="capability-number mono">03</span><h3>让图片和表格带着上下文被找到</h3><p>PDF 图片独立成块，并从周边正文补充上下文，检索后仍能还原语义与位置。</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="evidence-section page-width section-space" id="evidence" aria-labelledby="evidence-title">
+        <div class="feature-layout">
+          <div class="feature-copy">
+            <p class="section-index mono">03 / 原文溯源</p>
+            <h2 id="evidence-title">答案的每一步，<br />都能回到原文</h2>
+            <p class="feature-lead">检索不该是黑盒。查看分块、检查命中、打开原文，每一段上下文都能被验证。</p>
+            <ul class="feature-list">
+              <li><span class="list-marker mono">01</span><div><h3>分块与 PDF 并排对照</h3><p>点击片段，定位到对应页面的高亮区域。</p></div></li>
+              <li><span class="list-marker mono">02</span><div><h3>保留页码与位置映射</h3><p>检索片段映射回原始文档，形成清晰的证据链。</p></div></li>
+              <li><span class="list-marker mono">03</span><div><h3>检索效果可直接测试</h3><p>调节召回数量、混合权重与重排开关，比较每个结果。</p></div></li>
+            </ul>
+            <a class="text-link" href="#developers">了解检索管线 <span aria-hidden="true">↗</span></a>
+          </div>
+          <figure class="feature-figure">
+            <button class="image-button screenshot-frame" type="button" data-image="assets/pdf-evidence.png" data-alt="FlexRAG PDF 分块视图，中间高亮 RAG 综述论文的标题与摘要，右侧列出对应分块、页码与 token 数" aria-label="放大查看 PDF 分块与原文定位">
+              <img src="assets/pdf-evidence.png" alt="RAG 综述论文的标题与摘要高亮，与右侧分块一一对应" width="2000" height="1056" loading="lazy" />
+            </button>
+            <figcaption><span><span class="small-dot" aria-hidden="true"></span> 片段与原文，一一对应</span><span class="mono">PDF EVIDENCE VIEW</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="graph-section section-space" id="graph" aria-labelledby="graph-title">
+        <div class="page-width">
+          <div class="section-heading graph-heading">
+            <div><p class="section-index mono">04 / 知识图谱</p><h2 id="graph-title">发现文档之间的联系</h2></div>
+            <p>从已入库文本中提取实体与关系。聚焦一个实体，即可看到相邻实体、关系类型与原文证据，为跨文档问题补充一条检索路径。</p>
+          </div>
+          <div class="graph-stage">
+            <button class="image-button graph-image" type="button" data-image="assets/knowledge-graph.png" data-alt="FlexRAG 知识图谱，左侧为实体关系画布，右侧展示实体的关系类型与原文证据" aria-label="放大查看知识图谱">
+              <img src="assets/knowledge-graph.png" alt="真实文档构建的实体关系图谱，右侧同时展示实体的上下文、关系类型与原文证据" width="1440" height="960" loading="lazy" />
+            </button>
+          </div>
+          <div class="graph-features">
+            <div><h3>轻量，不引入图数据库</h3><p>基于每个分块的提及表构建，沿用现有元数据存储。</p></div>
+            <div><h3>引用来自真实原文</h3><p>实体、别名与关系证据经过原文校验，可查看上下文。</p></div>
+            <div><h3>与混合检索协同</h3><p>图谱召回作为第三条路径参与融合，为回答补充关系线索。</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="retrieval-section page-width section-space" aria-labelledby="retrieval-title">
+        <div class="section-heading">
+          <div><p class="section-index mono">05 / 检索实验室</p><h2 id="retrieval-title">不同的问题，走不同的检索路径</h2></div>
+          <p>简单问题直接检索，复杂问题按需分解；增强能力均可独立开关，不必为所有问题支付同样成本。</p>
+        </div>
+        <div class="question-routes" aria-label="针对不同问题的检索策略">
+          <article><span class="route-type mono">多轮追问</span><h3>把“它怎么样”还原成完整问题</h3><p>结合最近几轮对话改写指代不明的追问，再交给检索器。</p><span class="route-path mono">History → Rewrite → Retrieve</span></article>
+          <article class="route-emphasis"><span class="route-type mono">跨文档与比较</span><h3>把复杂问题拆成可回答的子问题</h3><p>子问题分别检索、合并去重；分解失败时回退普通检索。</p><span class="route-path mono">Decompose → Retrieve → Merge</span></article>
+          <article><span class="route-type mono">全局性问题</span><h3>让摘要补充细节之外的视角</h3><p>可选 RAPTOR 将相关片段聚类为层级摘要，与原始分块共同入库。</p><span class="route-path mono">Cluster → Summarize → Index</span></article>
+        </div>
+        <button class="image-button wide-screenshot" type="button" data-image="assets/retrieval-results.png" data-alt="FlexRAG 检索测试页，展示混合检索权重、召回数量调节，以及带分数的排序片段" aria-label="放大查看检索测试与排序结果">
+          <img src="assets/retrieval-results.png" alt="检索测试页，显示参数控制与五条排序后的真实检索结果" width="1440" height="960" loading="lazy" />
+        </button>
+        <div class="retrieval-tags"><span>向量 + 全文加权融合</span><span>可选重排与相关度阈值</span><span>查询分解</span><span>流式响应</span></div>
+      </section>
+
+      <section class="chat-section" id="chat" aria-labelledby="chat-title">
+        <div class="page-width chat-layout">
+          <div class="chat-copy">
+            <p class="section-index mono">06 / 知识问答</p>
+            <h2 id="chat-title">从检索能力，<br />到自然的对话体验</h2>
+            <p>选择一个知识库，连续追问；回答流式呈现，需要核查时再展开引用与来源文档。</p>
+            <ul class="chat-features">
+              <li><span class="list-marker mono">01</span><div><h3>会话有上下文，也有归属</h3><p>保存对话历史，支持重命名与继续提问；会话归属当前工作区。</p></div></li>
+              <li><span class="list-marker mono">02</span><div><h3>每次对话都可独立配置</h3><p>按会话选择模型、混合权重与召回数量，按需开启重排、改写、分解或图谱。</p></div></li>
+              <li><span class="list-marker mono">03</span><div><h3>回答可读，来源可查</h3><p>流式输出配合检索阶段提示；编号引用关联来源文档，可直接查看片段。</p></div></li>
+            </ul>
+          </div>
+          <figure class="chat-figure">
+            <button class="image-button screenshot-frame" type="button" data-image="assets/knowledge-chat.png" data-alt="FlexRAG 知识问答界面，展示 RAG 综述论文相关问题的真实回答、5 条来源引用和会话级检索设置" aria-label="放大查看知识问答与检索配置">
+              <img src="assets/knowledge-chat.png" alt="FlexRAG Chat 界面，中间为 RAG 综述论文问答与来源引用" width="1360" height="936" loading="lazy" />
+            </button>
+            <figcaption><span><span class="small-dot" aria-hidden="true"></span> 回答、引用与检索设置，在一个会话里协同</span><span class="mono">KNOWLEDGE CHAT</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="developer-section section-space" id="developers" aria-labelledby="developer-title">
+        <div class="page-width">
+          <div class="section-heading developer-heading">
+            <div><p class="section-index mono">07 / 为开发者而设计</p><h2 id="developer-title">既能使用，也能拆开重组</h2></div>
+            <p>从开箱即用的 Web 工作台，到 Python SDK 与 HTTP API，按场景选择集成方式。</p>
+          </div>
+          <div class="developer-grid">
+            <div class="architecture-panel">
+              <h3>每一层，都可以替换</h3>
+              <p>通过注册表组织组件，在同一套管线中切换模型、解析器与存储后端。</p>
+              <dl class="architecture-list">
+                <div><dt>模型接入</dt><dd>OpenAI-compatible</dd></div>
+                <div><dt>向量检索</dt><dd>FAISS / Elasticsearch</dd></div>
+                <div><dt>全文索引</dt><dd>Tantivy / Elasticsearch</dd></div>
+                <div><dt>元数据</dt><dd>SQLite / PostgreSQL</dd></div>
+                <div><dt>外部数据源</dt><dd>S3-compatible storage</dd></div>
+                <div><dt>接口</dt><dd>Python SDK / FastAPI / CLI</dd></div>
+              </dl>
+              <div class="local-note"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 20v-5h10v5"/></svg><span>SQLite + FAISS + Tantivy，即可在本地启动开发环境</span></div>
+            </div>
+            <div class="code-panel">
+              <div class="code-header"><span><span class="small-dot"></span> Python SDK</span><button class="copy-button" type="button" aria-label="复制 SDK 示例"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>复制</span></button></div>
+              <pre><code><span class="code-keyword">from</span> flexrag <span class="code-keyword">import</span> FlexRAG, FlexRAGConfig
+<span class="code-keyword">from</span> flexrag.config <span class="code-keyword">import</span> (
+    ChatModelConfig, EmbeddingConfig, ProviderConfig,
+)
+<span class="code-keyword">from</span> flexrag.model_scope <span class="code-keyword">import</span> ModelScope
+
+config = FlexRAGConfig()
+provider = ProviderConfig(base_url=<span class="code-string">"http://localhost:11434/v1"</span>)
+scope = ModelScope(
+    tenant_id=<span class="code-keyword">None</span>, providers=(provider,),
+    chat=ChatModelConfig(model=<span class="code-string">"llama3"</span>),
+    embedding=EmbeddingConfig(
+        model=<span class="code-string">"nomic-embed-text"</span>, dimension=<span class="code-number">768</span>,
+    ),
+    index=config.index, vlm=config.vlm, reranker=config.reranker,
+)
+
+<span class="code-keyword">async with</span> FlexRAG(config, providers=[provider]) <span class="code-keyword">as</span> rag:
+    kb = <span class="code-keyword">await</span> rag.create_kb(<span class="code-string">"My Docs"</span>)
+    <span class="code-keyword">await</span> rag.ingest(kb[<span class="code-string">"id"</span>], <span class="code-string">"paper.pdf"</span>, strategy=<span class="code-string">"paper"</span>)
+    <span class="code-keyword">async for</span> chunk <span class="code-keyword">in</span> rag.stream_query(
+        <span class="code-string">"What is RAG?"</span>, [kb[<span class="code-string">"id"</span>]], scope=scope,
+    ):
+        <span class="code-function">print</span>(chunk.answer, end=<span class="code-string">""</span>, flush=<span class="code-keyword">True</span>)</code></pre>
+              <div class="code-footer mono">YOUR DOCUMENTS. YOUR MODELS. YOUR STACK.</div>
+            </div>
+          </div>
+          <p class="engineering-line mono">异步文档构建 · 工作区与角色权限 · Token / Title / Group / Tree 四种分块策略</p>
+        </div>
+      </section>
+
+      <section class="closing-section page-width" aria-labelledby="closing-title">
+        <div class="closing-line" aria-hidden="true"><span></span><svg viewBox="0 0 32 32" fill="none"><rect x="3" y="3" width="18" height="18" rx="5"/><rect x="11" y="11" width="18" height="18" rx="5"/><path d="m15 16 2 2 4-5"/></svg><span></span></div>
+        <p class="section-index mono">FLEXRAG / PRODUCT OVERVIEW</p>
+        <h2 id="closing-title">让知识，真正成为答案的依据。</h2>
+        <p>从一份文档开始，构建属于你的知识工作流。</p>
+        <a class="button button-primary" href="#workflow">重新探索 FlexRAG <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" /></svg></a>
+      </section>
+    </main>
+
+    <footer class="site-footer page-width"><a class="brand footer-brand" href="#">FlexRAG<span class="brand-period">.</span></a><p>轻量级、可插拔的检索增强生成应用</p><div><span>联系</span><a href="mailto:guyunbin1864654@163.com">guyunbin1864654@163.com</a></div></footer>
+
+    <dialog class="image-dialog" aria-label="产品截图预览">
+      <div class="dialog-toolbar"><span>FlexRAG · 产品界面</span><button class="dialog-close icon-button" type="button" aria-label="关闭截图预览"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
+      <img class="dialog-image" src="assets/workspace.png" alt="" />
+    </dialog>
+  </body>
+</html>
